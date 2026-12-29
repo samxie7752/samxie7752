@@ -18,7 +18,7 @@ Every tool runs 100% client-side in browser memory — built for air-gapped plan
 | --- | --- |
 | **[RedactScrub](https://redactscrub.com/)** | Zero-upload browser PDF redactor & metadata scrubber — pixel-level rasterization, fresh container rebuild, `/AF` (ZUGFeRD) attachment purge, and automated `Cmd+A` forensic verification (EN / DE). |
 | **[pdf-redaction-forensics-checklist](https://github.com/samxie7752/pdf-redaction-forensics-checklist)** | Practical PDF redaction forensics checklist & CLI audit script (`pdftotext`, `exiftool`, `qpdf`) to catch hidden text, metadata, `%%EOF` revisions & OCG layers (MIT). |
-| **[redactscrub-extension](https://github.com/samxie7752/redactscrub-extension)** | Zero-permission offline MV3 Chrome extension for local PDF risk quick-scan (`/ObjStm`, `/AF`, revisions, metadata) & PII checksum validation (MIT). |
+| **[redactscrub-extension](https://github.com/samxie7752/redactscrub-extension)** | Zero-permission offline MV3 [Chrome Extension](https://chromewebstore.google.com/detail/jphmjellpgbfolanpjkleepmmkfclhbg) for local PDF risk quick-scan (`/ObjStm`, `/AF`, revisions, metadata) & PII checksum validation (MIT). |
 
 ### Elsewhere & Contact
 
